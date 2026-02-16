@@ -1,0 +1,162 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Budi Hartono",
+      "email": "budi@email.com",
+      "password": "password123",
+      "phone": "081234567890",
+      "avatar": "BS",
+      "joinDate": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "Siti Rahayu",
+      "email": "siti@email.com",
+      "password": "password123",
+      "phone": "082198765432",
+      "avatar": "SR",
+      "joinDate": "2024-03-22"
+    },
+    {
+      "id": "3",
+      "name": "Ahmad Wijaya",
+      "email": "ahmad@email.com",
+      "password": "password123",
+      "phone": "085312345678",
+      "avatar": "AW",
+      "joinDate": "2024-06-10"
+    }
+  ],
+  "packages": [
+    {
+      "id": "1",
+      "name": "Starter 1GB",
+      "quota": "1 GB",
+      "duration": "7 hari",
+      "price": 15000,
+      "category": "reguler",
+      "description": "Paket hemat untuk browsing ringan",
+      "speed": "Up to 10 Mbps"
+    },
+    {
+      "id": "2",
+      "name": "Basic 3GB",
+      "quota": "3 GB",
+      "duration": "30 hari",
+      "price": 35000,
+      "category": "reguler",
+      "description": "Cocok untuk kebutuhan sehari-hari",
+      "speed": "Up to 15 Mbps"
+    },
+    {
+      "id": "3",
+      "name": "Super 10GB",
+      "quota": "10 GB",
+      "duration": "30 hari",
+      "price": 65000,
+      "category": "reguler",
+      "description": "Paket favorit untuk streaming",
+      "speed": "Up to 25 Mbps",
+      "popular": true
+    },
+    {
+      "id": "4",
+      "name": "Mega 25GB",
+      "quota": "25 GB",
+      "duration": "30 hari",
+      "price": 99000,
+      "category": "reguler",
+      "description": "Internet super cepat tanpa batas",
+      "speed": "Up to 50 Mbps"
+    },
+    {
+      "id": "5",
+      "name": "Flash Sale 5GB",
+      "quota": "5 GB",
+      "duration": "15 hari",
+      "price": 25000,
+      "category": "promo",
+      "description": "Promo terbatas! Hemat hingga 50%",
+      "speed": "Up to 20 Mbps",
+      "popular": true
+    },
+    {
+      "id": "6",
+      "name": "Weekend 8GB",
+      "quota": "8 GB",
+      "duration": "3 hari",
+      "price": 20000,
+      "category": "promo",
+      "description": "Khusus weekend, kuota melimpah",
+      "speed": "Up to 30 Mbps"
+    },
+    {
+      "id": "7",
+      "name": "Unlimited Lite",
+      "quota": "Unlimited (FUP 15GB)",
+      "duration": "30 hari",
+      "price": 89000,
+      "category": "unlimited",
+      "description": "Internet tanpa batas dengan FUP",
+      "speed": "Up to 30 Mbps"
+    },
+    {
+      "id": "8",
+      "name": "Unlimited Max",
+      "quota": "Unlimited (FUP 50GB)",
+      "duration": "30 hari",
+      "price": 149000,
+      "category": "unlimited",
+      "description": "Paket unlimited premium",
+      "speed": "Up to 100 Mbps",
+      "popular": true
+    },
+    {
+      "id": "9",
+      "name": "Roaming Asia",
+      "quota": "3 GB",
+      "duration": "7 hari",
+      "price": 150000,
+      "category": "roaming",
+      "description": "Internet di seluruh Asia Tenggara",
+      "speed": "Up to 10 Mbps"
+    },
+    {
+      "id": "10",
+      "name": "Roaming Global",
+      "quota": "5 GB",
+      "duration": "15 hari",
+      "price": 350000,
+      "category": "roaming",
+      "description": "Akses internet di 100+ negara",
+      "speed": "Up to 15 Mbps"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN1771230887515",
+      "userId": 1,
+      "packageId": 1,
+      "packageName": "Starter 1GB",
+      "quota": "1 GB",
+      "price": 15000,
+      "paymentMethod": "GoPay",
+      "phoneNumber": "081234567890",
+      "date": "2026-02-16T08:34:47.515Z",
+      "status": "success"
+    },
+    {
+      "id": "TXN1771231060500",
+      "userId": 1,
+      "packageId": 9,
+      "packageName": "Roaming Asia",
+      "quota": "3 GB",
+      "price": 150000,
+      "paymentMethod": "GoPay",
+      "phoneNumber": "081234567890",
+      "date": "2026-02-16T08:37:40.500Z",
+      "status": "success"
+    }
+  ]
+}
